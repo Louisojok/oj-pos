@@ -1,0 +1,14 @@
+node_modules
+dist
+data
+backups
+coverage
+.vite
+.env
+.env.*
+.git
+.gitignore
+*.log
+tests
+playwright-report
+test-results
