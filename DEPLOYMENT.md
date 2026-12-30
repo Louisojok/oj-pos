@@ -2,7 +2,7 @@
 
 The app builds to one Node.js service: Express serves the API under `/api` and the built PWA in `dist/`. You need one Node host and one PostgreSQL database. Local backups can live on disk, and copies can go to any S3-compatible bucket (for example Cloudflare R2).
 
-> **Status:** this project has **not** been deployed. No hosting account, domain or repository key exists in the workspace. The steps below are the intended path; follow them with your own accounts.
+> **Status:** live at <https://oj-electronics-pos.onrender.com> (Render Web Service, Free plan, Frankfurt) with Neon PostgreSQL (project `oj-pos`, branch `production`, Frankfurt). Source: <https://github.com/Louisojok/oj-pos> (public, branch `main`). The Render key, GitHub token and Neon key are stored only in Freebuff project secrets; no keys are in this repo. The service was created through the Render API: region Frankfurt, Docker, health check `/api/health`, `DATABASE_URL` set from Neon, migrations 001–003 applied and the owner account seeded on first start. Note: the Render Free plan sleeps after about 15 minutes without traffic, so the first page load can take about one minute. Cloud backup copies (R2/S3) are not configured yet, and `BACKUP_DIR` on Render is ephemeral. The steps below remain the manual path.
 
 ## Recommended free starting stack
 

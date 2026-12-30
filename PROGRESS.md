@@ -97,7 +97,7 @@ Migration 003 upgrade check (30 Dec 2026): `server/tests/migrations.test.ts` bui
 
 ## Known gaps / not done
 
-- **Not deployed.** No hosting account, repository remote or domain credentials were available. Free-hosting steps are in `DEPLOYMENT.md`.
+- **Deployed** on Render (Free plan, Frankfurt) with Neon PostgreSQL (branch `production`, Frankfurt): <https://oj-electronics-pos.onrender.com>. Source repo: <https://github.com/Louisojok/oj-pos> (public, `main`; auto-deploy on push). Free plan sleeps when idle. Cloud backup copies (R2/S3) are not configured yet. Details in `DEPLOYMENT.md`.
 - **UI not visually checked in a browser.** The cloud browser was unavailable during the build. Layouts, modals and flows need a click-through on desktop and Android.
 - **Not tested on real hardware:** thermal/A4 printers, Android/Windows PWA install, offline multi-device use, Excel/PDF files opened in office apps. Follow `DEVICE_CHECKLIST.md` on the real devices to close this gap.
 - **Not tested on a live PostgreSQL server** (only PGlite). The `pg` adapter is implemented and follows the same SQL.

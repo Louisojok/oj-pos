@@ -143,4 +143,4 @@ Not verified here:
 - Printing on a real 80 mm thermal printer or A4 printer, and installation as a PWA on Android/Windows/iOS, were not tested. Use [DEVICE_CHECKLIST.md](DEVICE_CHECKLIST.md) for these checks on real devices.
 - No live PostgreSQL server was tested; tests and smoke runs used the embedded PGlite engine. The `pg` driver path follows the same SQL and migration files.
 - Excel import/export and PDF export were type-checked and built, but no file was opened in Excel or a PDF viewer.
-- The app has **not** been deployed. There are no hosting or repository credentials in this workspace.
+- The app is live at <https://oj-electronics-pos.onrender.com> (Render Free plan + Neon PostgreSQL, Frankfurt). `/api/health`, owner login and the dashboard were checked in a real browser on 30 Dec 2026. Not yet checked on a real phone, on the shop Wi-Fi, or after a long idle period (the Free plan sleeps when idle).
